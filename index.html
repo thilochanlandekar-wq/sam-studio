@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>Be My Valentine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card" id="card">
+        <h1 id="question">Kya tum meri Valentine banogi? ❤️</h1>
+        <div class="buttons">
+            <button id="yesBtn" onclick="accept()">YES</button>
+            <button id="noBtn" onclick="reject()">NO</button>
+        </div>
+    </div>
+
+    <script>
+        let scale = 1;
+        function reject() {
+            scale += 0.4;
+            document.getElementById('yesBtn').style.transform = `scale(${scale})`;
+            document.getElementById('noBtn').style.margin = "20px";
+        }
+
+        function accept() {
+            document.body.innerHTML = '<h1 class="msg">I Love You So Much! ❤️</h1>';
+            setInterval(() => {
+                const el = document.createElement('div');
+                el.innerHTML = ['❤️', '🌹', '🎈', 'LOVE'][Math.floor(Math.random()*4)];
+                el.className = 'elements';
+                el.style.left = Math.random() * 100 + 'vw';
+                el.style.animationDuration = Math.random() * 3 + 2 + 's';
+                document.body.appendChild(el);
+                setTimeout(() => el.remove(), 4000);
+            }, 150);
+        }
+    </script>
+</body>
+</html>
