@@ -1,0 +1,97 @@
+@charset "UTF-8";
+/* General Reset & Cinematic Theme */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f0f0f;
+    color: #ffffff;
+}
+
+/* Hero Section with Background */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* Yahan aap apne studio ki acchi image ka link daal sakte hain */
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1964&auto=format&fit=crop') center/cover;
+}
+
+/* Animations */
+.animate-text {
+    font-size: 4rem;
+    letter-spacing: 2px;
+    color: #e5b869; /* Gold accent */
+    animation: fadeInDown 1.5s ease-out;
+}
+
+.animate-subtext {
+    font-size: 1.5rem;
+    margin: 15px 0 30px;
+    animation: fadeInUp 2s ease-out;
+}
+
+.btn {
+    padding: 12px 30px;
+    background-color: #e5b869;
+    color: #0f0f0f;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ffffff;
+    box-shadow: 0 0 15px #e5b869;
+}
+
+.animate-btn {
+    display: inline-block;
+    animation: fadeIn 2.5s ease-in;
+}
+
+/* Keyframes for smooth entry */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Booking Form */
+.booking-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.booking-form {
+    max-width: 500px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.booking-form input, .booking-form select {
+    padding: 15px;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    color: white;
+    border-radius: 5px;
+}
